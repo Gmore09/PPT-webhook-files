@@ -1,0 +1,9 @@
+{
+  "name": "ppt-webhook",
+  "version": "1.0.0",
+  "description": "PPT builder for N8N webhook",
+  "main": "build_ppt.js",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
